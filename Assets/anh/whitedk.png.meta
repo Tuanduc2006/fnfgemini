@@ -1,0 +1,780 @@
+fileFormatVersion: 2
+guid: 95fdc5b8f7a315e45b24207d852c048b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3175948300019863899
+    second: whitedk_0
+  - first:
+      213: -11925823249960550
+    second: whitedk_1
+  - first:
+      213: 6353572028930073167
+    second: whitedk_2
+  - first:
+      213: 681844574199332283
+    second: whitedk_3
+  - first:
+      213: 3892787644770048053
+    second: whitedk_4
+  - first:
+      213: 6157987447651073897
+    second: whitedk_5
+  - first:
+      213: 8857130065100471816
+    second: whitedk_6
+  - first:
+      213: 2497448428191388752
+    second: whitedk_7
+  - first:
+      213: -128268231845893666
+    second: whitedk_8
+  - first:
+      213: 8567211155035359335
+    second: whitedk_9
+  - first:
+      213: 2932276408204287763
+    second: whitedk_10
+  - first:
+      213: -8701006404904381264
+    second: whitedk_11
+  - first:
+      213: 3609521212427911034
+    second: whitedk_12
+  - first:
+      213: 5792887911870110647
+    second: whitedk_13
+  - first:
+      213: -8393147073528868794
+    second: whitedk_14
+  - first:
+      213: 5025929593027130384
+    second: whitedk_15
+  - first:
+      213: 820637834589530289
+    second: whitedk_16
+  - first:
+      213: -5909498122910349419
+    second: whitedk_17
+  - first:
+      213: 8851356853482645584
+    second: whitedk_18
+  - first:
+      213: 4685821503539866151
+    second: whitedk_19
+  - first:
+      213: -2728039242642158846
+    second: whitedk_20
+  - first:
+      213: 1695351320279624034
+    second: whitedk_21
+  - first:
+      213: 8996999104532398473
+    second: whitedk_22
+  - first:
+      213: 4659993521044180221
+    second: whitedk_23
+  - first:
+      213: -8109316201576035153
+    second: whitedk_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: whitedk_0
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 1645
+        width: 542
+        height: 386
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ae6f4819d3cce3d0800000000000000
+      internalID: -3175948300019863899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: whitedk_1
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 1639
+        width: 520
+        height: 386
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a913885e681a5dff0800000000000000
+      internalID: -11925823249960550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: whitedk_2
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 1641
+        width: 517
+        height: 383
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f422c3ff81c6c2850800000000000000
+      internalID: 6353572028930073167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: whitedk_3
+      rect:
+        serializedVersion: 2
+        x: 1673
+        y: 1641
+        width: 520
+        height: 386
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbdbd251706667900800000000000000
+      internalID: 681844574199332283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: whitedk_4
+      rect:
+        serializedVersion: 2
+        x: 2234
+        y: 1622
+        width: 310
+        height: 409
+      alignment: 9
+      pivot: {x: 0.29799095, y: 0.023000255}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5385c80fcb5f50630800000000000000
+      internalID: 3892787644770048053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: whitedk_5
+      rect:
+        serializedVersion: 2
+        x: 2585
+        y: 1618
+        width: 312
+        height: 392
+      alignment: 9
+      pivot: {x: 0.3001975, y: 0.034790352}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96f7e8c05f0957550800000000000000
+      internalID: 6157987447651073897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: whitedk_6
+      rect:
+        serializedVersion: 2
+        x: 2936
+        y: 1626
+        width: 313
+        height: 384
+      alignment: 9
+      pivot: {x: 0.3019692, y: 0.014527321}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80efebbfdd8daea70800000000000000
+      internalID: 8857130065100471816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: whitedk_7
+      rect:
+        serializedVersion: 2
+        x: 3280
+        y: 1630
+        width: 313
+        height: 391
+      alignment: 9
+      pivot: {x: 0.32474992, y: 0.0033786315}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05494370d18b8a220800000000000000
+      internalID: 2497448428191388752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: whitedk_8
+      rect:
+        serializedVersion: 2
+        x: 3629
+        y: 1630
+        width: 312
+        height: 395
+      alignment: 9
+      pivot: {x: 0.3318098, y: 0.0038716376}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed9abd409bc483ef0800000000000000
+      internalID: -128268231845893666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: whitedk_9
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 1203
+        width: 519
+        height: 384
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76885ab8729d4e670800000000000000
+      internalID: 8567211155035359335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: whitedk_10
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 1203
+        width: 496
+        height: 393
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31f564e7bd981b820800000000000000
+      internalID: 2932276408204287763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: whitedk_11
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 1203
+        width: 489
+        height: 399
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b4964f46c0df3780800000000000000
+      internalID: -8701006404904381264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: whitedk_12
+      rect:
+        serializedVersion: 2
+        x: 1670
+        y: 1203
+        width: 489
+        height: 399
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7fb00c2b68971230800000000000000
+      internalID: 3609521212427911034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: whitedk_13
+      rect:
+        serializedVersion: 2
+        x: 2214
+        y: 1189
+        width: 356
+        height: 413
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bb1ca22dd8746050800000000000000
+      internalID: 5792887911870110647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: whitedk_14
+      rect:
+        serializedVersion: 2
+        x: 2551
+        y: 1234
+        width: 171
+        height: 224
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 640d3b6943d858b80800000000000000
+      internalID: -8393147073528868794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: whitedk_15
+      rect:
+        serializedVersion: 2
+        x: 2735
+        y: 1189
+        width: 359
+        height: 397
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 014718a1650bfb540800000000000000
+      internalID: 5025929593027130384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: whitedk_16
+      rect:
+        serializedVersion: 2
+        x: 3064
+        y: 1233
+        width: 171
+        height: 214
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b864fb33cd736b00800000000000000
+      internalID: 820637834589530289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: whitedk_17
+      rect:
+        serializedVersion: 2
+        x: 3266
+        y: 1189
+        width: 357
+        height: 405
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 597471f54ce3dfda0800000000000000
+      internalID: -5909498122910349419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: whitedk_18
+      rect:
+        serializedVersion: 2
+        x: 3594
+        y: 1236
+        width: 171
+        height: 215
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0586d08692656da70800000000000000
+      internalID: 8851356853482645584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: whitedk_19
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 760
+        width: 358
+        height: 407
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72a6167b4d1670140800000000000000
+      internalID: 4685821503539866151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: whitedk_20
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 809
+        width: 172
+        height: 216
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20b0df833ce042ad0800000000000000
+      internalID: -2728039242642158846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: whitedk_21
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 736
+        width: 507
+        height: 426
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 269a1ce1b09178710800000000000000
+      internalID: 1695351320279624034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: whitedk_22
+      rect:
+        serializedVersion: 2
+        x: 1082
+        y: 736
+        width: 527
+        height: 434
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98149267403cbdc70800000000000000
+      internalID: 8996999104532398473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: whitedk_23
+      rect:
+        serializedVersion: 2
+        x: 1619
+        y: 736
+        width: 529
+        height: 437
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfcc57dea6f9ba040800000000000000
+      internalID: 4659993521044180221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: whitedk_24
+      rect:
+        serializedVersion: 2
+        x: 2157
+        y: 736
+        width: 529
+        height: 434
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fac8db131ebe57f80800000000000000
+      internalID: -8109316201576035153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: fc93a5e5f5c0152449feca8732be0092
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      whitedk_0: -3175948300019863899
+      whitedk_1: -11925823249960550
+      whitedk_10: 2932276408204287763
+      whitedk_11: -8701006404904381264
+      whitedk_12: 3609521212427911034
+      whitedk_13: 5792887911870110647
+      whitedk_14: -8393147073528868794
+      whitedk_15: 5025929593027130384
+      whitedk_16: 820637834589530289
+      whitedk_17: -5909498122910349419
+      whitedk_18: 8851356853482645584
+      whitedk_19: 4685821503539866151
+      whitedk_2: 6353572028930073167
+      whitedk_20: -2728039242642158846
+      whitedk_21: 1695351320279624034
+      whitedk_22: 8996999104532398473
+      whitedk_23: 4659993521044180221
+      whitedk_24: -8109316201576035153
+      whitedk_3: 681844574199332283
+      whitedk_4: 3892787644770048053
+      whitedk_5: 6157987447651073897
+      whitedk_6: 8857130065100471816
+      whitedk_7: 2497448428191388752
+      whitedk_8: -128268231845893666
+      whitedk_9: 8567211155035359335
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1116 @@
+fileFormatVersion: 2
+guid: a24e95e6cb1d7644b87d6b6a549afa08
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5805403473166811993
+    second: noteSplashes_0
+  - first:
+      213: -7356665045413137082
+    second: noteSplashes_1
+  - first:
+      213: 7020111412819023129
+    second: noteSplashes_2
+  - first:
+      213: -7587404869726434589
+    second: noteSplashes_3
+  - first:
+      213: 3694035443675864607
+    second: noteSplashes_4
+  - first:
+      213: 2981102717704600510
+    second: noteSplashes_5
+  - first:
+      213: 4513644514016648644
+    second: noteSplashes_6
+  - first:
+      213: 3476387763438033838
+    second: noteSplashes_7
+  - first:
+      213: -1395068144296562260
+    second: noteSplashes_8
+  - first:
+      213: 2822288043135236571
+    second: noteSplashes_9
+  - first:
+      213: 4629571237320434254
+    second: noteSplashes_10
+  - first:
+      213: 2466560913866090944
+    second: noteSplashes_11
+  - first:
+      213: -509556999412605598
+    second: noteSplashes_12
+  - first:
+      213: -1343609634542184059
+    second: noteSplashes_13
+  - first:
+      213: -7502796627738887989
+    second: noteSplashes_14
+  - first:
+      213: 3807042372664231390
+    second: noteSplashes_15
+  - first:
+      213: 2083845242550514715
+    second: noteSplashes_16
+  - first:
+      213: -5756390511364805448
+    second: noteSplashes_17
+  - first:
+      213: 8810723940811286427
+    second: noteSplashes_18
+  - first:
+      213: -1246897420603421322
+    second: noteSplashes_19
+  - first:
+      213: -1134405792583948898
+    second: noteSplashes_20
+  - first:
+      213: -1848226342884583756
+    second: noteSplashes_21
+  - first:
+      213: 9220854070909551666
+    second: noteSplashes_22
+  - first:
+      213: -5988968837724814175
+    second: noteSplashes_23
+  - first:
+      213: 6355520617320967060
+    second: noteSplashes_24
+  - first:
+      213: -8656889844633887430
+    second: noteSplashes_25
+  - first:
+      213: -7941261169600082918
+    second: noteSplashes_26
+  - first:
+      213: 245118503443583259
+    second: noteSplashes_27
+  - first:
+      213: 2522060205610567622
+    second: noteSplashes_28
+  - first:
+      213: 8701041360430353489
+    second: noteSplashes_29
+  - first:
+      213: 5762859469988702831
+    second: noteSplashes_30
+  - first:
+      213: 2428244176545558132
+    second: noteSplashes_31
+  - first:
+      213: -1114848183192472559
+    second: noteSplashes_32
+  - first:
+      213: -3850860625533006848
+    second: noteSplashes_33
+  - first:
+      213: 5658529725715287681
+    second: noteSplashes_34
+  - first:
+      213: -1670432169951219792
+    second: noteSplashes_35
+  - first:
+      213: 4940854018558748968
+    second: noteSplashes_36
+  - first:
+      213: -3700552759048543652
+    second: noteSplashes_37
+  - first:
+      213: 3441244482165037558
+    second: noteSplashes_38
+  - first:
+      213: -1646387825871105204
+    second: noteSplashes_39
+  - first:
+      213: 1786806802628592855
+    second: noteSplashes_40
+  - first:
+      213: 2469027674235358121
+    second: noteSplashes_41
+  - first:
+      213: -4429314629826456703
+    second: noteSplashes_42
+  - first:
+      213: 8834382039870586462
+    second: noteSplashes_43
+  - first:
+      213: -9177877230682843460
+    second: noteSplashes_44
+  - first:
+      213: 5729486491466945364
+    second: noteSplashes_45
+  - first:
+      213: 4229401346225654298
+    second: noteSplashes_46
+  - first:
+      213: 1659686016928974353
+    second: noteSplashes_47
+  - first:
+      213: -2446304011690470947
+    second: noteSplashes_48
+  - first:
+      213: -6894684451068687674
+    second: noteSplashes_49
+  - first:
+      213: 8554915501828389138
+    second: noteSplashes_50
+  - first:
+      213: 8118892884580271357
+    second: noteSplashes_51
+  - first:
+      213: -4030499264987464369
+    second: noteSplashes_52
+  - first:
+      213: -3763742444677936326
+    second: noteSplashes_53
+  - first:
+      213: -5956550991317203673
+    second: noteSplashes_54
+  - first:
+      213: 740533858668660470
+    second: noteSplashes_55
+  - first:
+      213: 1875429504199843298
+    second: noteSplashes_56
+  - first:
+      213: -3875997444390832221
+    second: noteSplashes_57
+  - first:
+      213: 255101766837995582
+    second: noteSplashes_58
+  - first:
+      213: -5531091698672342331
+    second: noteSplashes_59
+  - first:
+      213: -4663696983684606168
+    second: noteSplashes_60
+  - first:
+      213: -5462331521890324371
+    second: noteSplashes_61
+  - first:
+      213: 6686702647524283506
+    second: noteSplashes_62
+  - first:
+      213: -6404975995047516204
+    second: noteSplashes_63
+  - first:
+      213: -250880849340599049
+    second: noteSplashes_64
+  - first:
+      213: 2297080018594914803
+    second: noteSplashes_65
+  - first:
+      213: 410874883134824240
+    second: noteSplashes_66
+  - first:
+      213: 2204864904338309143
+    second: noteSplashes_67
+  - first:
+      213: 4533467375581804010
+    second: noteSplashes_68
+  - first:
+      213: 7837643451782943481
+    second: noteSplashes_69
+  - first:
+      213: 3379329092713997250
+    second: noteSplashes_70
+  - first:
+      213: 7050791052341249135
+    second: noteSplashes_71
+  - first:
+      213: -4136284224884682579
+    second: noteSplashes_72
+  - first:
+      213: -117451069196600343
+    second: noteSplashes_73
+  - first:
+      213: 4654417268228253400
+    second: noteSplashes_74
+  - first:
+      213: 7617837447035868868
+    second: noteSplashes_75
+  - first:
+      213: 6193104895930612525
+    second: noteSplashes_76
+  - first:
+      213: -3916560456683253085
+    second: noteSplashes_77
+  - first:
+      213: -7817037909539352283
+    second: noteSplashes_78
+  - first:
+      213: 1976472862052208016
+    second: noteSplashes_79
+  - first:
+      213: -4864281841729119254
+    second: noteSplashes_80
+  - first:
+      213: -1562653456885235857
+    second: noteSplashes_81
+  - first:
+      213: -3854826500791061077
+    second: noteSplashes_82
+  - first:
+      213: -1768678489237867136
+    second: noteSplashes_83
+  - first:
+      213: 3374530338042207028
+    second: noteSplashes_84
+  - first:
+      213: 5892261854429922445
+    second: noteSplashes_85
+  - first:
+      213: -8617017503917712074
+    second: noteSplashes_86
+  - first:
+      213: 7498311274344142604
+    second: noteSplashes_87
+  - first:
+      213: 7457597458324317804
+    second: noteSplashes_88
+  - first:
+      213: -7069964888879872741
+    second: noteSplashes_89
+  - first:
+      213: 5630156054210583349
+    second: noteSplashes_90
+  - first:
+      213: -8392549587656836557
+    second: noteSplashes_91
+  - first:
+      213: -6726540867984247691
+    second: noteSplashes_92
+  - first:
+      213: -9068804965664460002
+    second: noteSplashes_93
+  - first:
+      213: -4304299541292213072
+    second: noteSplashes_94
+  - first:
+      213: 7541199342250917754
+    second: noteSplashes_95
+  - first:
+      213: -1076932432970744456
+    second: noteSplashes_96
+  - first:
+      213: 1351048667229964262
+    second: noteSplashes_97
+  - first:
+      213: 8169391357015247774
+    second: noteSplashes_98
+  - first:
+      213: 2797238971447914920
+    second: noteSplashes_99
+  - first:
+      213: -8706311543490558390
+    second: noteSplashes_100
+  - first:
+      213: -5170154890292854508
+    second: noteSplashes_101
+  - first:
+      213: -6389491032211712718
+    second: noteSplashes_102
+  - first:
+      213: -6621524484795826020
+    second: noteSplashes_103
+  - first:
+      213: -6293851108611225891
+    second: noteSplashes_104
+  - first:
+      213: -8357809142072550424
+    second: noteSplashes_105
+  - first:
+      213: 7507386143513008932
+    second: noteSplashes_106
+  - first:
+      213: -3290237426371737
+    second: noteSplashes_107
+  - first:
+      213: 5200962833753875339
+    second: noteSplashes_108
+  - first:
+      213: 3520918238297796621
+    second: noteSplashes_109
+  - first:
+      213: 5271539556104652571
+    second: noteSplashes_110
+  - first:
+      213: 1158709407008462474
+    second: noteSplashes_111
+  - first:
+      213: -5828982507743462321
+    second: noteSplashes_112
+  - first:
+      213: 3567516575777211095
+    second: noteSplashes_113
+  - first:
+      213: 7515114664677339454
+    second: noteSplashes_114
+  - first:
+      213: -5917189983439280683
+    second: noteSplashes_115
+  - first:
+      213: -8455413736161557554
+    second: noteSplashes_116
+  - first:
+      213: -9077174643550358077
+    second: noteSplashes_117
+  - first:
+      213: 6267181771031024378
+    second: noteSplashes_118
+  - first:
+      213: -4792774758812721166
+    second: noteSplashes_119
+  - first:
+      213: -2830176256539206796
+    second: noteSplashes_120
+  - first:
+      213: 7691992095903406847
+    second: noteSplashes_121
+  - first:
+      213: 1203265523999787354
+    second: noteSplashes_122
+  - first:
+      213: 210787640543221973
+    second: noteSplashes_123
+  - first:
+      213: 6540716022920203582
+    second: noteSplashes_124
+  - first:
+      213: -3491562802124568153
+    second: noteSplashes_125
+  - first:
+      213: 8262116537518900228
+    second: noteSplashes_126
+  - first:
+      213: -5889408532036301277
+    second: noteSplashes_127
+  - first:
+      213: -3364946914852057404
+    second: noteSplashes_128
+  - first:
+      213: -6023223202266269727
+    second: noteSplashes_129
+  - first:
+      213: 3841549739323371988
+    second: noteSplashes_130
+  - first:
+      213: -8347153356477070312
+    second: noteSplashes_131
+  - first:
+      213: -8616191681996404844
+    second: noteSplashes_132
+  - first:
+      213: -6010672394908018022
+    second: noteSplashes_133
+  - first:
+      213: -5840561142196575988
+    second: noteSplashes_134
+  - first:
+      213: -1740058348897143704
+    second: noteSplashes_135
+  - first:
+      213: 1275493448907530281
+    second: noteSplashes_136
+  - first:
+      213: -6847886920319323424
+    second: noteSplashes_137
+  - first:
+      213: -3395796890191996221
+    second: noteSplashes_138
+  - first:
+      213: -5412130401314662793
+    second: noteSplashes_139
+  - first:
+      213: -1233383616310673038
+    second: noteSplashes_140
+  - first:
+      213: 2093193132249268884
+    second: noteSplashes_141
+  - first:
+      213: -2268516186237164215
+    second: noteSplashes_142
+  - first:
+      213: -7584762281118664656
+    second: noteSplashes_143
+  - first:
+      213: 6251190210989211298
+    second: noteSplashes_144
+  - first:
+      213: -3404045384682280822
+    second: noteSplashes_145
+  - first:
+      213: -7955760836410667072
+    second: noteSplashes_146
+  - first:
+      213: 5797581541477567906
+    second: noteSplashes_147
+  - first:
+      213: 7724114964724839299
+    second: noteSplashes_148
+  - first:
+      213: 4236548296712325749
+    second: noteSplashes_149
+  - first:
+      213: 8946996395852775098
+    second: noteSplashes_150
+  - first:
+      213: -6170423368574197562
+    second: noteSplashes_151
+  - first:
+      213: 6550999768301153845
+    second: noteSplashes_152
+  - first:
+      213: 1182282705830216432
+    second: noteSplashes_153
+  - first:
+      213: -4336277466698950309
+    second: noteSplashes_154
+  - first:
+      213: -7011382390206245359
+    second: noteSplashes_155
+  - first:
+      213: 2010006933588438674
+    second: noteSplashes_156
+  - first:
+      213: 5400804067672201629
+    second: noteSplashes_157
+  - first:
+      213: 1406119903245012715
+    second: noteSplashes_158
+  - first:
+      213: 3243098103273701259
+    second: noteSplashes_159
+  - first:
+      213: -2250769719885209263
+    second: noteSplashes_160
+  - first:
+      213: 7474448309907015784
+    second: noteSplashes_161
+  - first:
+      213: 6019025307579361081
+    second: noteSplashes_162
+  - first:
+      213: 8602752191109279241
+    second: noteSplashes_163
+  - first:
+      213: 7278784132374026806
+    second: noteSplashes_164
+  - first:
+      213: -6362041889844483241
+    second: noteSplashes_165
+  - first:
+      213: 6348296885747019050
+    second: noteSplashes_166
+  - first:
+      213: 593200879146239270
+    second: noteSplashes_167
+  - first:
+      213: -516854418946699167
+    second: noteSplashes_168
+  - first:
+      213: -4318430354273173846
+    second: noteSplashes_169
+  - first:
+      213: -8607130216091361823
+    second: noteSplashes_170
+  - first:
+      213: -6004609160355649961
+    second: noteSplashes_171
+  - first:
+      213: -3973931957196957382
+    second: noteSplashes_172
+  - first:
+      213: 6579620633335893792
+    second: noteSplashes_173
+  - first:
+      213: -2485975917964891809
+    second: noteSplashes_174
+  - first:
+      213: -74160853264839172
+    second: noteSplashes_175
+  - first:
+      213: -2868736129480453991
+    second: noteSplashes_176
+  - first:
+      213: -7931821759127738075
+    second: noteSplashes_177
+  - first:
+      213: 8930264184574278659
+    second: noteSplashes_178
+  - first:
+      213: 2586019490800464283
+    second: noteSplashes_179
+  - first:
+      213: 9209930920739086320
+    second: noteSplashes_180
+  - first:
+      213: 5756446164020193928
+    second: noteSplashes_181
+  - first:
+      213: 5483419688273506170
+    second: noteSplashes_182
+  - first:
+      213: 9054946484981542426
+    second: noteSplashes_183
+  - first:
+      213: 8720895935395752925
+    second: noteSplashes_184
+  - first:
+      213: -2290712877314075101
+    second: noteSplashes_185
+  - first:
+      213: -1833848149723908572
+    second: noteSplashes_186
+  - first:
+      213: -3182126639397602808
+    second: noteSplashes_187
+  - first:
+      213: 2716668423023546660
+    second: noteSplashes_188
+  - first:
+      213: 1151771567055577312
+    second: noteSplashes_189
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: noteSplashes_0
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 1760
+        width: 182
+        height: 204
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7acb21cac401f6fa0800000000000000
+      internalID: -5805403473166811993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: noteSplashes_1
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 1746
+        width: 222
+        height: 240
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 645fd945e10e7e990800000000000000
+      internalID: -7356665045413137082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: noteSplashes_2
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 1740
+        width: 232
+        height: 248
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9155eb4c2227c6160800000000000000
+      internalID: 7020111412819023129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: noteSplashes_3
+      rect:
+        serializedVersion: 2
+        x: 1638
+        y: 1738
+        width: 236
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ea03e4887f14b690800000000000000
+      internalID: -7587404869726434589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: noteSplashes_4
+      rect:
+        serializedVersion: 2
+        x: 482
+        y: 1417
+        width: 182
+        height: 203
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1e90080aa9d34330800000000000000
+      internalID: 3694035443675864607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: noteSplashes_5
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 1402
+        width: 222
+        height: 240
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebbfbbf80210f5920800000000000000
+      internalID: 2981102717704600510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: noteSplashes_6
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 1396
+        width: 232
+        height: 248
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cd5a5c65cfa3ae30800000000000000
+      internalID: 4513644514016648644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: noteSplashes_7
+      rect:
+        serializedVersion: 2
+        x: 1638
+        y: 1394
+        width: 232
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eab1d3d804c9e3030800000000000000
+      internalID: 3476387763438033838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: noteSplashes_8
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 1072
+        width: 182
+        height: 204
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca17db50ae8b3ace0800000000000000
+      internalID: -1395068144296562260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: noteSplashes_9
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 1058
+        width: 222
+        height: 240
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd978e8a508ca2720800000000000000
+      internalID: 2822288043135236571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: noteSplashes_10
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 1052
+        width: 232
+        height: 248
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e42a9d6038a8f3040800000000000000
+      internalID: 4629571237320434254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: noteSplashes_11
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 1050
+        width: 236
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c9e9df251cfa3220800000000000000
+      internalID: 2466560913866090944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: noteSplashes_12
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 728
+        width: 182
+        height: 204
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26d9239db90bde8f0800000000000000
+      internalID: -509556999412605598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: noteSplashes_13
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 714
+        width: 222
+        height: 240
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5891258f72a8a5de0800000000000000
+      internalID: -1343609634542184059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: noteSplashes_14
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 708
+        width: 232
+        height: 248
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc8ff95f736b0e790800000000000000
+      internalID: -7502796627738887989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: noteSplashes_15
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 706
+        width: 236
+        height: 252
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed5038b0ed455d430800000000000000
+      internalID: 3807042372664231390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: noteSplashes_16
+      rect:
+        serializedVersion: 2
+        x: 2384
+        y: 27
+        width: 600
+        height: 600
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b147c19153e4bec10800000000000000
+      internalID: 2083845242550514715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: noteSplashes_17
+      rect:
+        serializedVersion: 2
+        x: 3152
+        y: 91
+        width: 600
+        height: 600
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bcebad14513d10b0800000000000000
+      internalID: -5756390511364805448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: bcbaa2470967c3c46ac4d3f079881d22
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":600.0,"y":600.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      noteSplashes_0: -5805403473166811993
+      noteSplashes_1: -7356665045413137082
+      noteSplashes_10: 4629571237320434254
+      noteSplashes_11: 2466560913866090944
+      noteSplashes_12: -509556999412605598
+      noteSplashes_13: -1343609634542184059
+      noteSplashes_14: -7502796627738887989
+      noteSplashes_15: 3807042372664231390
+      noteSplashes_16: 2083845242550514715
+      noteSplashes_17: -5756390511364805448
+      noteSplashes_2: 7020111412819023129
+      noteSplashes_3: -7587404869726434589
+      noteSplashes_4: 3694035443675864607
+      noteSplashes_5: 2981102717704600510
+      noteSplashes_6: 4513644514016648644
+      noteSplashes_7: 3476387763438033838
+      noteSplashes_8: -1395068144296562260
+      noteSplashes_9: 2822288043135236571
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

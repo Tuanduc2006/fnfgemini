@@ -1,0 +1,780 @@
+fileFormatVersion: 2
+guid: a176eac7f40033142b0742f124ba7654
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2870663184467658400
+    second: gfpolus_0
+  - first:
+      213: -3937440923453057247
+    second: gfpolus_1
+  - first:
+      213: 3837630964176581890
+    second: gfpolus_2
+  - first:
+      213: -8407894395467055557
+    second: gfpolus_3
+  - first:
+      213: -7476468850040692731
+    second: gfpolus_4
+  - first:
+      213: 5799576442136610716
+    second: gfpolus_5
+  - first:
+      213: -7624163558133204724
+    second: gfpolus_6
+  - first:
+      213: 7705442832542838112
+    second: gfpolus_7
+  - first:
+      213: 6547350428930616037
+    second: gfpolus_8
+  - first:
+      213: 1298613144635072377
+    second: gfpolus_9
+  - first:
+      213: 5586331641598229358
+    second: gfpolus_10
+  - first:
+      213: 2918495265886703910
+    second: gfpolus_11
+  - first:
+      213: -6555099189231066438
+    second: gfpolus_12
+  - first:
+      213: 5436902777935035837
+    second: gfpolus_13
+  - first:
+      213: -6383706294779400502
+    second: gfpolus_14
+  - first:
+      213: 3096161121960839019
+    second: gfpolus_15
+  - first:
+      213: 5117143930030955338
+    second: gfpolus_16
+  - first:
+      213: 8761537393319020832
+    second: gfpolus_17
+  - first:
+      213: -864517292977925799
+    second: gfpolus_18
+  - first:
+      213: -1435941586256106228
+    second: gfpolus_19
+  - first:
+      213: 411320574077832192
+    second: gfpolus_20
+  - first:
+      213: -358482973731625775
+    second: gfpolus_21
+  - first:
+      213: -3167436078240160032
+    second: gfpolus_22
+  - first:
+      213: 8459931717325360744
+    second: gfpolus_23
+  - first:
+      213: 3063215561456046529
+    second: gfpolus_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 110
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: gfpolus_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3417
+        width: 699
+        height: 670
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a68cf3f4f4a6d720800000000000000
+      internalID: 2870663184467658400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gfpolus_1
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 3417
+        width: 704
+        height: 670
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1279e7177566b59c0800000000000000
+      internalID: -3937440923453057247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gfpolus_2
+      rect:
+        serializedVersion: 2
+        x: 1411
+        y: 3419
+        width: 704
+        height: 669
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 205f8ce7701024530800000000000000
+      internalID: 3837630964176581890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gfpolus_3
+      rect:
+        serializedVersion: 2
+        x: 2119
+        y: 3419
+        width: 699
+        height: 669
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3e30312898215b80800000000000000
+      internalID: -8407894395467055557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gfpolus_4
+      rect:
+        serializedVersion: 2
+        x: 2822
+        y: 3415
+        width: 701
+        height: 673
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5002d03613f3e3890800000000000000
+      internalID: -7476468850040692731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gfpolus_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2731
+        width: 699
+        height: 671
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c97c641fb0c3c7050800000000000000
+      internalID: 5799576442136610716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gfpolus_6
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 2725
+        width: 699
+        height: 677
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c09fdff63a7813690800000000000000
+      internalID: -7624163558133204724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gfpolus_7
+      rect:
+        serializedVersion: 2
+        x: 1407
+        y: 2714
+        width: 700
+        height: 689
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06dabc65e6b3fea60800000000000000
+      internalID: 7705442832542838112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gfpolus_8
+      rect:
+        serializedVersion: 2
+        x: 2111
+        y: 2712
+        width: 699
+        height: 691
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ea2968968cdcda50800000000000000
+      internalID: 6547350428930616037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gfpolus_9
+      rect:
+        serializedVersion: 2
+        x: 2815
+        y: 2712
+        width: 699
+        height: 692
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97f50a256c9950210800000000000000
+      internalID: 1298613144635072377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gfpolus_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2015
+        width: 699
+        height: 684
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6bbcf6c703a68d40800000000000000
+      internalID: 5586331641598229358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gfpolus_11
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 2015
+        width: 704
+        height: 684
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62116d14bf3908820800000000000000
+      internalID: 2918495265886703910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gfpolus_12
+      rect:
+        serializedVersion: 2
+        x: 1411
+        y: 2016
+        width: 704
+        height: 684
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab26e6e840c9705a0800000000000000
+      internalID: -6555099189231066438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gfpolus_13
+      rect:
+        serializedVersion: 2
+        x: 2119
+        y: 2016
+        width: 699
+        height: 684
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbdf6254542c37b40800000000000000
+      internalID: 5436902777935035837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gfpolus_14
+      rect:
+        serializedVersion: 2
+        x: 2823
+        y: 2014
+        width: 699
+        height: 687
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aceaf3d72f48867a0800000000000000
+      internalID: -6383706294779400502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gfpolus_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1316
+        width: 699
+        height: 687
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b67c9d1e226c7fa20800000000000000
+      internalID: 3096161121960839019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gfpolus_16
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 1314
+        width: 699
+        height: 688
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4b9a06ea4fb30740800000000000000
+      internalID: 5117143930030955338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gfpolus_17
+      rect:
+        serializedVersion: 2
+        x: 1407
+        y: 1310
+        width: 700
+        height: 692
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 029051fa6db379970800000000000000
+      internalID: 8761537393319020832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gfpolus_18
+      rect:
+        serializedVersion: 2
+        x: 2111
+        y: 1310
+        width: 699
+        height: 691
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9515ed93a1e9004f0800000000000000
+      internalID: -864517292977925799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gfpolus_19
+      rect:
+        serializedVersion: 2
+        x: 2815
+        y: 1311
+        width: 699
+        height: 690
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0d6ef83cb2821ce0800000000000000
+      internalID: -1435941586256106228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gfpolus_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 624
+        width: 700
+        height: 673
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00c08b202ed45b500800000000000000
+      internalID: 411320574077832192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gfpolus_21
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 621
+        width: 701
+        height: 676
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d463bc72a9660bf0800000000000000
+      internalID: -358482973731625775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gfpolus_22
+      rect:
+        serializedVersion: 2
+        x: 1406
+        y: 621
+        width: 702
+        height: 676
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e62dbb2ba10b04d0800000000000000
+      internalID: -3167436078240160032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gfpolus_23
+      rect:
+        serializedVersion: 2
+        x: 2110
+        y: 621
+        width: 701
+        height: 676
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86e0d330317b76570800000000000000
+      internalID: 8459931717325360744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: gfpolus_24
+      rect:
+        serializedVersion: 2
+        x: 2814
+        y: 621
+        width: 701
+        height: 676
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c15903d25ab28a20800000000000000
+      internalID: 3063215561456046529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 7753e41d7977b6b4e86d79d78861dbeb
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      gfpolus_0: 2870663184467658400
+      gfpolus_1: -3937440923453057247
+      gfpolus_10: 5586331641598229358
+      gfpolus_11: 2918495265886703910
+      gfpolus_12: -6555099189231066438
+      gfpolus_13: 5436902777935035837
+      gfpolus_14: -6383706294779400502
+      gfpolus_15: 3096161121960839019
+      gfpolus_16: 5117143930030955338
+      gfpolus_17: 8761537393319020832
+      gfpolus_18: -864517292977925799
+      gfpolus_19: -1435941586256106228
+      gfpolus_2: 3837630964176581890
+      gfpolus_20: 411320574077832192
+      gfpolus_21: -358482973731625775
+      gfpolus_22: -3167436078240160032
+      gfpolus_23: 8459931717325360744
+      gfpolus_24: 3063215561456046529
+      gfpolus_3: -8407894395467055557
+      gfpolus_4: -7476468850040692731
+      gfpolus_5: 5799576442136610716
+      gfpolus_6: -7624163558133204724
+      gfpolus_7: 7705442832542838112
+      gfpolus_8: 6547350428930616037
+      gfpolus_9: 1298613144635072377
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

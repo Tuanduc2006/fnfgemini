@@ -1,0 +1,1380 @@
+fileFormatVersion: 2
+guid: e7bb9cfd0f4e0e64da0af537606884d6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3639570660576481622
+    second: bfpolus_0
+  - first:
+      213: -6271618649947965443
+    second: bfpolus_1
+  - first:
+      213: -4879318865435528336
+    second: bfpolus_2
+  - first:
+      213: -4825263779148646210
+    second: bfpolus_3
+  - first:
+      213: 769100821530787466
+    second: bfpolus_4
+  - first:
+      213: 2290893134305678529
+    second: bfpolus_5
+  - first:
+      213: -5465980608102459187
+    second: bfpolus_6
+  - first:
+      213: 5786916347125652366
+    second: bfpolus_7
+  - first:
+      213: 6272598396333288368
+    second: bfpolus_8
+  - first:
+      213: 6385383309758376388
+    second: bfpolus_9
+  - first:
+      213: 8267428549993897320
+    second: bfpolus_10
+  - first:
+      213: 6215185693257509672
+    second: bfpolus_11
+  - first:
+      213: -6066262983246944559
+    second: bfpolus_12
+  - first:
+      213: 7141057783291480608
+    second: bfpolus_13
+  - first:
+      213: -1253141550390444903
+    second: bfpolus_14
+  - first:
+      213: 8745981259704930720
+    second: bfpolus_15
+  - first:
+      213: 3940341115986502534
+    second: bfpolus_16
+  - first:
+      213: -2242955417154952634
+    second: bfpolus_17
+  - first:
+      213: 3971183539190605534
+    second: bfpolus_18
+  - first:
+      213: -1453786082744208883
+    second: bfpolus_19
+  - first:
+      213: -4858324269405053830
+    second: bfpolus_20
+  - first:
+      213: -115275653588750779
+    second: bfpolus_21
+  - first:
+      213: -3963539666918644337
+    second: bfpolus_22
+  - first:
+      213: 6724446143091475217
+    second: bfpolus_23
+  - first:
+      213: 4246504416424494225
+    second: bfpolus_24
+  - first:
+      213: -5977257854372800182
+    second: bfpolus_25
+  - first:
+      213: -2798105863999972546
+    second: bfpolus_26
+  - first:
+      213: -1253711113791937244
+    second: bfpolus_27
+  - first:
+      213: 7909418266769543663
+    second: bfpolus_28
+  - first:
+      213: -6444087413546894913
+    second: bfpolus_29
+  - first:
+      213: -3474144125881451638
+    second: bfpolus_30
+  - first:
+      213: -7702575187627093476
+    second: bfpolus_31
+  - first:
+      213: 4497881249742033319
+    second: bfpolus_32
+  - first:
+      213: 5830775410389613280
+    second: bfpolus_33
+  - first:
+      213: 4083536875397330218
+    second: bfpolus_34
+  - first:
+      213: 687267210942778759
+    second: bfpolus_35
+  - first:
+      213: 3538103971906480117
+    second: bfpolus_36
+  - first:
+      213: 2031426673309618956
+    second: bfpolus_37
+  - first:
+      213: 3108337872062652235
+    second: bfpolus_38
+  - first:
+      213: -1515553220965804900
+    second: bfpolus_39
+  - first:
+      213: -2956494983034869117
+    second: bfpolus_40
+  - first:
+      213: 4004480332477444006
+    second: bfpolus_41
+  - first:
+      213: -375279071696039423
+    second: bfpolus_42
+  - first:
+      213: -7372865344497812842
+    second: bfpolus_43
+  - first:
+      213: -255121911132572400
+    second: bfpolus_44
+  - first:
+      213: -1927277240864918356
+    second: bfpolus_45
+  - first:
+      213: -5199101278129793303
+    second: bfpolus_46
+  - first:
+      213: -2800864195403335108
+    second: bfpolus_47
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: bfpolus_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3720
+        width: 380
+        height: 376
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaea76974c5ad7dc0800000000000000
+      internalID: -3639570660576481622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bfpolus_1
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 3720
+        width: 382
+        height: 376
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df7f22bf01cb6f8a0800000000000000
+      internalID: -6271618649947965443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bfpolus_2
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 3716
+        width: 380
+        height: 380
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0737ad7f75d294cb0800000000000000
+      internalID: -4879318865435528336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bfpolus_3
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 3716
+        width: 380
+        height: 380
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb839408828390db0800000000000000
+      internalID: -4825263779148646210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bfpolus_4
+      rect:
+        serializedVersion: 2
+        x: 1628
+        y: 3716
+        width: 380
+        height: 380
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8ebdcf4f156caa00800000000000000
+      internalID: 769100821530787466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bfpolus_5
+      rect:
+        serializedVersion: 2
+        x: 2034
+        y: 3716
+        width: 380
+        height: 380
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c4dba00b23eacf10800000000000000
+      internalID: 2290893134305678529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bfpolus_6
+      rect:
+        serializedVersion: 2
+        x: 2440
+        y: 3720
+        width: 382
+        height: 376
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc811e0d89fe424b0800000000000000
+      internalID: -5465980608102459187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bfpolus_7
+      rect:
+        serializedVersion: 2
+        x: 2850
+        y: 3696
+        width: 384
+        height: 400
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8b535fd1c14f4050800000000000000
+      internalID: 5786916347125652366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bfpolus_8
+      rect:
+        serializedVersion: 2
+        x: 3260
+        y: 3700
+        width: 386
+        height: 396
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bb6120020fbc0750800000000000000
+      internalID: 6272598396333288368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bfpolus_9
+      rect:
+        serializedVersion: 2
+        x: 3674
+        y: 3680
+        width: 382
+        height: 416
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c92bdcf9407d9850800000000000000
+      internalID: 6385383309758376388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bfpolus_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3234
+        width: 380
+        height: 420
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86d1f48a67ecbb270800000000000000
+      internalID: 8267428549993897320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bfpolus_11
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 3234
+        width: 372
+        height: 418
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82b24b36576c04650800000000000000
+      internalID: 6215185693257509672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bfpolus_12
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 3234
+        width: 372
+        height: 418
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d6e67905fd40dba0800000000000000
+      internalID: -6066262983246944559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bfpolus_13
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 3234
+        width: 372
+        height: 418
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02a80ad08322a1360800000000000000
+      internalID: 7141057783291480608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bfpolus_14
+      rect:
+        serializedVersion: 2
+        x: 1604
+        y: 3234
+        width: 372
+        height: 418
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99cf1bb3662fb9ee0800000000000000
+      internalID: -1253141550390444903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bfpolus_15
+      rect:
+        serializedVersion: 2
+        x: 2004
+        y: 3234
+        width: 382
+        height: 420
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a19fe41e97ff5970800000000000000
+      internalID: 8745981259704930720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bfpolus_16
+      rect:
+        serializedVersion: 2
+        x: 2412
+        y: 3218
+        width: 374
+        height: 434
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 683ed304e57eea630800000000000000
+      internalID: 3940341115986502534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bfpolus_17
+      rect:
+        serializedVersion: 2
+        x: 2814
+        y: 3218
+        width: 374
+        height: 434
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 642e0798eeb6fd0e0800000000000000
+      internalID: -2242955417154952634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bfpolus_18
+      rect:
+        serializedVersion: 2
+        x: 3214
+        y: 3230
+        width: 356
+        height: 424
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed6a55f736a7c1730800000000000000
+      internalID: 3971183539190605534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bfpolus_19
+      rect:
+        serializedVersion: 2
+        x: 3598
+        y: 3230
+        width: 356
+        height: 424
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d02ff9e924d13dbe0800000000000000
+      internalID: -1453786082744208883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bfpolus_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2766
+        width: 352
+        height: 424
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7cd37641d3c39cb0800000000000000
+      internalID: -4858324269405053830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bfpolus_21
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 2766
+        width: 354
+        height: 424
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54e67906765766ef0800000000000000
+      internalID: -115275653588750779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bfpolus_22
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 2766
+        width: 354
+        height: 424
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f85e4243cadaef8c0800000000000000
+      internalID: -3963539666918644337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bfpolus_23
+      rect:
+        serializedVersion: 2
+        x: 1138
+        y: 2766
+        width: 354
+        height: 424
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1138636b328025d50800000000000000
+      internalID: 6724446143091475217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bfpolus_24
+      rect:
+        serializedVersion: 2
+        x: 1518
+        y: 2768
+        width: 356
+        height: 422
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1940c1e844d9eea30800000000000000
+      internalID: 4246504416424494225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bfpolus_25
+      rect:
+        serializedVersion: 2
+        x: 1902
+        y: 2750
+        width: 366
+        height: 440
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a49123b76a38c0da0800000000000000
+      internalID: -5977257854372800182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bfpolus_26
+      rect:
+        serializedVersion: 2
+        x: 2296
+        y: 2750
+        width: 372
+        height: 440
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3b185caa812b29d0800000000000000
+      internalID: -2798105863999972546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bfpolus_27
+      rect:
+        serializedVersion: 2
+        x: 2696
+        y: 2740
+        width: 360
+        height: 450
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 425e87b626ce99ee0800000000000000
+      internalID: -1253711113791937244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bfpolus_28
+      rect:
+        serializedVersion: 2
+        x: 3084
+        y: 2740
+        width: 362
+        height: 450
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe1d8caf106e3cd60800000000000000
+      internalID: 7909418266769543663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bfpolus_29
+      rect:
+        serializedVersion: 2
+        x: 3474
+        y: 2746
+        width: 366
+        height: 444
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb9b8fdb3a00296a0800000000000000
+      internalID: -6444087413546894913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bfpolus_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2268
+        width: 364
+        height: 444
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8b7356035c59cfc0800000000000000
+      internalID: -3474144125881451638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bfpolus_31
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 2268
+        width: 366
+        height: 444
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c12dfb54da4fa1590800000000000000
+      internalID: -7702575187627093476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bfpolus_32
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 2268
+        width: 366
+        height: 444
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a193c47a2fab6e30800000000000000
+      internalID: 4497881249742033319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bfpolus_33
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 2262
+        width: 362
+        height: 450
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eafa5dc7531be050800000000000000
+      internalID: 5830775410389613280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bfpolus_34
+      rect:
+        serializedVersion: 2
+        x: 1568
+        y: 2280
+        width: 370
+        height: 432
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2534451723aba830800000000000000
+      internalID: 4083536875397330218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bfpolus_35
+      rect:
+        serializedVersion: 2
+        x: 1966
+        y: 2278
+        width: 364
+        height: 434
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78d840613e9a98900800000000000000
+      internalID: 687267210942778759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bfpolus_36
+      rect:
+        serializedVersion: 2
+        x: 2356
+        y: 2304
+        width: 380
+        height: 410
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f762e711ded91130800000000000000
+      internalID: 3538103971906480117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bfpolus_37
+      rect:
+        serializedVersion: 2
+        x: 2764
+        y: 2304
+        width: 380
+        height: 410
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c039fd1ebc3113c10800000000000000
+      internalID: 2031426673309618956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bfpolus_38
+      rect:
+        serializedVersion: 2
+        x: 3170
+        y: 2302
+        width: 380
+        height: 410
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4f103273d8032b20800000000000000
+      internalID: 3108337872062652235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bfpolus_39
+      rect:
+        serializedVersion: 2
+        x: 3578
+        y: 2302
+        width: 380
+        height: 410
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c945222106ca7fae0800000000000000
+      internalID: -1515553220965804900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bfpolus_40
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1820
+        width: 374
+        height: 416
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38a6bf32a7b68f6d0800000000000000
+      internalID: -2956494983034869117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bfpolus_41
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 1820
+        width: 376
+        height: 416
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6af2b5f45a5c29730800000000000000
+      internalID: 4004480332477444006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bfpolus_42
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 1808
+        width: 378
+        height: 428
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1025bef2cadbacaf0800000000000000
+      internalID: -375279071696039423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bfpolus_43
+      rect:
+        serializedVersion: 2
+        x: 1206
+        y: 1808
+        width: 378
+        height: 428
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69a7b6448025ea990800000000000000
+      internalID: -7372865344497812842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bfpolus_44
+      rect:
+        serializedVersion: 2
+        x: 1610
+        y: 1806
+        width: 376
+        height: 430
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 015368839ff957cf0800000000000000
+      internalID: -255121911132572400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bfpolus_45
+      rect:
+        serializedVersion: 2
+        x: 2014
+        y: 1806
+        width: 376
+        height: 430
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca43d828f8fe045e0800000000000000
+      internalID: -1927277240864918356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bfpolus_46
+      rect:
+        serializedVersion: 2
+        x: 2416
+        y: 1806
+        width: 376
+        height: 430
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e65bcdfee419d7b0800000000000000
+      internalID: -5199101278129793303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bfpolus_47
+      rect:
+        serializedVersion: 2
+        x: 2820
+        y: 1806
+        width: 376
+        height: 430
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3abfd89ad45129d0800000000000000
+      internalID: -2800864195403335108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: ff5910a9c5634b9419dcedc5ba224423
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      bfpolus_0: -3639570660576481622
+      bfpolus_1: -6271618649947965443
+      bfpolus_10: 8267428549993897320
+      bfpolus_11: 6215185693257509672
+      bfpolus_12: -6066262983246944559
+      bfpolus_13: 7141057783291480608
+      bfpolus_14: -1253141550390444903
+      bfpolus_15: 8745981259704930720
+      bfpolus_16: 3940341115986502534
+      bfpolus_17: -2242955417154952634
+      bfpolus_18: 3971183539190605534
+      bfpolus_19: -1453786082744208883
+      bfpolus_2: -4879318865435528336
+      bfpolus_20: -4858324269405053830
+      bfpolus_21: -115275653588750779
+      bfpolus_22: -3963539666918644337
+      bfpolus_23: 6724446143091475217
+      bfpolus_24: 4246504416424494225
+      bfpolus_25: -5977257854372800182
+      bfpolus_26: -2798105863999972546
+      bfpolus_27: -1253711113791937244
+      bfpolus_28: 7909418266769543663
+      bfpolus_29: -6444087413546894913
+      bfpolus_3: -4825263779148646210
+      bfpolus_30: -3474144125881451638
+      bfpolus_31: -7702575187627093476
+      bfpolus_32: 4497881249742033319
+      bfpolus_33: 5830775410389613280
+      bfpolus_34: 4083536875397330218
+      bfpolus_35: 687267210942778759
+      bfpolus_36: 3538103971906480117
+      bfpolus_37: 2031426673309618956
+      bfpolus_38: 3108337872062652235
+      bfpolus_39: -1515553220965804900
+      bfpolus_4: 769100821530787466
+      bfpolus_40: -2956494983034869117
+      bfpolus_41: 4004480332477444006
+      bfpolus_42: -375279071696039423
+      bfpolus_43: -7372865344497812842
+      bfpolus_44: -255121911132572400
+      bfpolus_45: -1927277240864918356
+      bfpolus_46: -5199101278129793303
+      bfpolus_47: -2800864195403335108
+      bfpolus_5: 2290893134305678529
+      bfpolus_6: -5465980608102459187
+      bfpolus_7: 5786916347125652366
+      bfpolus_8: 6272598396333288368
+      bfpolus_9: 6385383309758376388
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
